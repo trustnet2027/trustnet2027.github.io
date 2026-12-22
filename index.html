@@ -6,19 +6,23 @@
 <title>TrustNet 2027 — Trustworthy and Secure Intelligence for Wireless, IoT, and Edge Networks | IEEE WoWMoM 2027</title>
 <meta name="description" content="TrustNet 2027, a full-day workshop on trustworthy and secure intelligence for wireless, IoT, and edge networks, co-located with IEEE WoWMoM 2027, June 21–24, 2027, Irvine, California, USA. Paper submission deadline: February 19, 2027.">
 <style>
-  :root { --ink:#1a2332; --muted:#5a6a7d; --accent:#0b5fa5; --accent-dark:#083d6b; --soft:#f2f6fa; --line:#dbe4ee; }
+  :root { --ink:#1a2332; --muted:#5a6a7d; --accent:#0b6b5e; --accent-dark:#084f45; --soft:#f3f7f5; --line:#d8e2de; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--ink); line-height:1.65; }
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
-  header.hero { background:linear-gradient(135deg,var(--accent-dark),var(--accent)); color:#fff; padding:3.2rem 1.25rem 2.6rem; text-align:center; }
-  header.hero .kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.82rem; opacity:.85; margin:0 0 .6rem; }
-  header.hero h1 { margin:0 auto .6rem; max-width:920px; font-size:2.05rem; line-height:1.25; }
-  header.hero .sub { margin:0; font-size:1.05rem; opacity:.92; }
-  header.hero .cta { display:inline-block; margin-top:1.4rem; background:#fff; color:var(--accent-dark); font-weight:600; padding:.65rem 1.5rem; border-radius:999px; }
-  header.hero .cta:hover { text-decoration:none; background:var(--soft); }
+  header.hero { background:#fff; border-bottom:4px solid var(--accent); }
+  header.hero .masthead { max-width:1150px; margin:0 auto; padding:2.2rem 1.25rem 1.6rem; text-align:left; }
+  header.hero .kicker { text-transform:uppercase; letter-spacing:.08em; font-size:clamp(.5rem,2.55vw,.95rem); color:#6b7672; margin:0 0 .35rem; white-space:nowrap; font-family:"Arial Narrow","Helvetica Neue Condensed",Arial,sans-serif; }
+  header.hero h1 { margin:0; font-size:clamp(2.4rem,6vw,3.4rem); line-height:1.05; color:var(--accent); font-family:"Arial Narrow","Helvetica Neue Condensed",Arial,sans-serif; letter-spacing:.01em; white-space:nowrap; }
+  header.hero .sub { margin:.45rem 0 0; font-size:clamp(.6rem,2.7vw,1.2rem); text-transform:uppercase; letter-spacing:.06em; color:#22282a; font-family:"Arial Narrow","Helvetica Neue Condensed",Arial,sans-serif; white-space:nowrap; }
+  .infostrip { background:var(--soft); border-bottom:1px solid var(--line); }
+  .infostrip .cols { max-width:1150px; margin:0 auto; padding:1rem 1.25rem; display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; }
+  .infostrip .col { border-left:3px solid var(--accent); padding-left:.8rem; }
+  .infostrip .col .big { font-family:"Arial Narrow","Helvetica Neue Condensed",Arial,sans-serif; text-transform:uppercase; letter-spacing:.05em; font-size:1.05rem; font-weight:700; color:var(--ink); }
+  .infostrip .col .small { color:var(--muted); font-size:.9rem; font-family:Georgia,"Times New Roman",serif; }
   nav { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); text-align:center; padding:.65rem .5rem; z-index:10; }
-  nav a { margin:0 .75rem; font-size:.95rem; font-weight:500; white-space:nowrap; }
+  nav a { margin:0 .75rem; font-size:.88rem; font-weight:600; white-space:nowrap; text-transform:uppercase; letter-spacing:.06em; color:#4c5854; font-family:"Arial Narrow","Helvetica Neue Condensed",Arial,sans-serif; }
   main { max-width:880px; margin:0 auto; padding:2rem 1.25rem 3rem; }
   section { margin-bottom:2.6rem; }
   h2 { font-size:1.45rem; border-bottom:2px solid var(--accent); padding-bottom:.35rem; margin:0 0 1rem; }
@@ -37,17 +41,25 @@
   .person .email { font-size:.9rem; word-break:break-all; }
   .note { color:var(--muted); font-size:.94rem; }
   footer { border-top:1px solid var(--line); color:var(--muted); text-align:center; padding:1.6rem 1rem; font-size:.9rem; }
-  @media (max-width:640px){ header.hero h1{font-size:1.55rem;} nav a{margin:0 .45rem;} .program td:first-child{width:105px;} }
+  @media (max-width:640px){ .infostrip .cols{grid-template-columns:1fr; gap:.8rem;} nav a{margin:0 .45rem;} .program td:first-child{width:105px;} }
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <p class="kicker">Full-Day Workshop · Co-located with IEEE WoWMoM 2027</p>
-  <h1>TrustNet 2027<br>Trustworthy and Secure Intelligence for Wireless, IoT, and Edge Networks</h1>
-  <p class="sub">June 21–24, 2027 · Irvine, California, USA</p>
-  <a class="cta" href="https://edas.info/N36098">Submit a Paper</a>
+  <div class="masthead">
+    <p class="kicker">Trustworthy and Secure Intelligence for Wireless, IoT, and Edge Networks</p>
+    <h1>TrustNet 2027</h1>
+    <p class="sub">Full-Day Workshop &middot; Co-located with IEEE WoWMoM 2027 &middot; 21&ndash;24 June 2027 &middot; Irvine, California, USA</p>
+  </div>
 </header>
+<div class="infostrip">
+  <div class="cols">
+    <div class="col"><div class="big">19 February 2027</div><div class="small">Paper submission deadline (23:59 AoE)</div></div>
+    <div class="col"><div class="big"><a href="#cfp">Call for Papers</a></div><div class="small">Topics, important dates and submission details</div></div>
+    <div class="col"><div class="big"><a href="https://edas.info/N36098">Submit a Paper</a></div><div class="small">Electronic submission via EDAS</div></div>
+  </div>
+</div>
 
 <nav>
   <a href="#cfp">Call for Papers</a>
